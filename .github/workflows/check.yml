@@ -1,0 +1,28 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Syntax
+        run: node --check index.js
+
+      - name: Plugin contract
+        run: |
+          node --input-type=module -e "
+            import('./index.js').then(m => {
+              const ok = typeof m.apply === 'function' && typeof m.name === 'string' && Array.isArray(m.inject)
+              if (!ok) { console.error('bad exports:', Object.keys(m)); process.exit(1) }
+              console.log('ok:', m.name, m.inject)
+            }).catch(e => { console.error(e); process.exit(1) })
+          "
