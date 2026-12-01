@@ -1,0 +1,29 @@
+{
+  "name": "@local/github-auth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-time GitHub setup for DeepSeek Harness: wires git to the GitHub CLI and keeps a token in the credential store so no session asks for a login again.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "github",
+    "credentials",
+    "cordis"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

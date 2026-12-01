@@ -1,0 +1,10 @@
+- insert:
+    - id: github-auth
+      name: '@local/github-auth'
+      config:
+        # Teach git to ask the gh CLI for its keyring token. Idempotent, and it
+        # copies no secret anywhere — this is what stops the repeated logins.
+        autoSetupGit: true
+        # If a token was stored through action "login", export it as
+        # GH_TOKEN / GITHUB_TOKEN so every child process inherits it.
+        autoInjectToken: true
