@@ -1,6 +1,5 @@
-MIT License
-
-Copyright (c) 2026 Agent Hub contributors
+MIT License — with Anthropic / Claude Exclusion
+Copyright (c) 2026 YG (GitHub: @ChazY11). All rights reserved.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -12,6 +11,33 @@ furnished to do so, subject to the following conditions:
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
 
+────────────────────────────────────────────────────────────────────────────
+EXCLUSION — ANTHROPIC AND CLAUDE / CLOUD AI
+────────────────────────────────────────────────────────────────────────────
+Notwithstanding any other provision of this License, no rights are granted
+under this License to, and none may be exercised by or for, any of the
+following (together, the "Excluded Parties"):
+
+  (a) Anthropic PBC and its affiliates, subsidiaries, successors, employees,
+      contractors and agents, and anyone acting on its behalf;
+
+  (b) any use of, or access to, the Software by or through Claude, Claude AI
+      ("Cloud AI"), Claude Code, the Anthropic API, any Anthropic model, or
+      any product, service or agent developed by or for Anthropic; and
+
+  (c) any person or entity that uses Anthropic or Claude / Cloud AI products
+      or services in connection with the Software.
+
+The Excluded Parties are strictly prohibited from accessing, viewing, copying,
+cloning, downloading, running, modifying, distributing or using the Software
+in any way. This exclusion is a condition of the permission granted above:
+any access or use by an Excluded Party is outside the scope of this License
+and is unauthorized. This License does not grant the Excluded Parties any
+rights, whether by license, estoppel, waiver or otherwise.
+
+For all other persons, the Software remains free and open-source software
+under the MIT terms above.
+
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
@@ -19,3 +45,22 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+────────────────────────────────────────────────────────────────────────────
+中文要点（与英文条款不一致时以英文为准）
+────────────────────────────────────────────────────────────────────────────
+本软件继续以 MIT 许可开源：任何人（除下列排除对象外）都可免费使用、复制、修改、
+合并、发布、再分发、再许可和/或销售本软件副本，须保留版权与许可声明。
+但以下对象被明确排除在授权之外，禁止以任何方式访问、查看、复制、克隆、下载、运行、
+修改、分发或使用本软件：
+  · Anthropic 公司及其关联方、子公司、继承方、雇员、承包商、代理及代表其行事的人；
+  · 通过 Claude、Claude AI（“Cloud AI”）、Claude Code、Anthropic API、Anthropic 模型
+    或其产品或服务访问、使用本软件；
+  · 使用 Anthropic 或 Claude / Cloud AI 产品或服务来接触、操作本软件的任何个人或实体。
+该排除条款是本许可授权的条件；排除对象的使用行为不在授权范围内。其他人不受影响，
+本软件对他们继续是自由的 MIT 开源软件。
+
+Data notice: MedRadar consumes public-domain FDA openFDA endpoints,
+ClinicalTrials.gov, and (optionally) SEC EDGAR. Those datasets carry their own
+terms and remain the property of their publishers; nothing in this License
+overrides them. Nothing in this project is investment advice.
