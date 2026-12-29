@@ -2,6 +2,7 @@
   "name": "@local/github-auth",
   "version": "1.0.0",
   "private": true,
+      "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "description": "One-time GitHub setup for DeepSeek Harness: wires git to the GitHub CLI and keeps a token in the credential store so no session asks for a login again.",
   "keywords": [
